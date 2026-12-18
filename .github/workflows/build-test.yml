@@ -13,7 +13,7 @@ on:
       enable_wed:
         description: '【网络加速】编入 WED（MTK Wi-Fi 硬件转发驱动，默认编入；只有 HNAT 开启时才实际使用）'
         required: false
-        default: true
+        default: false
         type: boolean
       lan_ip:
         description: '【基础】默认 LAN 地址（仅影响全新刷机/恢复出厂，保留配置升级不受影响）'
